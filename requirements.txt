@@ -1,0 +1,7 @@
+playwright
+pytest
+python-dotenv
+streamlit
+SpeechRecognition
+openai
+
